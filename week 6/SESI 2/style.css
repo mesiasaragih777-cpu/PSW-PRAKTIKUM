@@ -1,0 +1,157 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+:root {
+    --brand: #da8c3f;
+    --space: 1rem;
+    --surface: white;
+    --ink: #244439;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: var(--ink);
+    font-size: 1rem;
+    line-height: 1.6;
+    margin: 0;
+}
+
+header {
+    width: 90%;
+    max-width: 60rem;
+    margin: 1rem auto;
+}
+
+main {
+    width: 90%;
+    max-width: 60rem;
+    margin-inline: auto;
+}
+
+h1 {
+    font-size: 2rem;
+    line-height: 1.2;
+    color: saddlebrown;
+}
+
+p {
+    max-width: 65ch;
+}
+
+/* Navigasi */
+
+.nav-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    list-style: none;
+    padding: 0;
+}
+
+.nav-list a {
+    color: var(--brand);
+    text-decoration: none;
+}
+
+.nav-list a:hover {
+    text-decoration: underline;
+}
+
+/* Card */
+
+.catalog {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: 1fr;
+}
+
+@media (min-width: 48rem) {
+    .catalog {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: var(--space-2, 1rem);
+    background: var(--surface);
+    border: 1px solid #ccd;
+    min-width: 0;
+    color: black;
+}
+
+/* Uji Overflow Sebelum Perbaikan 
+Hapus aturan width ini setelah mengambil bukti before 
+
+.card {
+    width: 900px;
+} 
+*/
+
+
+
+#labelPanjang {
+    display: block;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+}
+
+#labelPanjang.label-keluar {
+    width: 2000px;
+    max-width: none;
+}
+
+.card h2 {
+    overflow-wrap: anywhere;
+    color: chocolate;
+}
+
+.card h2,
+.card p {
+    margin: 0;
+}
+
+.card a {
+    align-self: start;
+}
+
+/* Kontrol Form */
+
+input,
+select,
+textarea {
+    max-width: 100%;
+}
+
+/* Tabel */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+th,
+td {
+    border: 1px solid #ccd;
+    padding: 0.75rem;
+    text-align: left;
+}
+
+th {
+    background-color: #f2f4f7;
+}
+
+/* Footer */
+
+footer {
+    width: 90%;
+    max-width: 60rem;
+    margin: 1rem auto;
+    color: darkcyan;
+}
