@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pendaftaran Lokakarya</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+    <button type="button" class="back" data-url="index.html">← Kembali ke Beranda</button>
+
+    <h1>Pendaftaran Lokakarya</h1>
+    <p class="subtitle">Isi formulir berikut untuk mendaftar lokakarya.</p>
+
+    <form id="form-pendaftaran">
+      <div class="form-group">
+        <label for="nama">Nama Lengkap :</label>
+        <br>
+        <input type="text" id="nama" name="nama" required>
+      </div>
+
+      <div class="form-group">
+        <label for="nim">NIM :</label>
+        <br>
+        <input type="text" id="nim" name="nim" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email :</label>
+        <br>
+        <input type="email" id="email" name="email" required>
+      </div>
+
+      <div class="form-group">
+        <label for="prodi">Program Studi :</label>
+        <br>
+        <input type="text" id="prodi" name="prodi" required>
+      </div>
+
+      <div class="form-group">
+        <label for="lokakarya">Pilih Lokakarya :</label>
+        <br>
+        <select id="lokakarya" name="lokakarya" required>
+          <option value="">-- Pilih Lokakarya --</option>
+          <option>Dasar Desain Grafis</option>
+          <option>Pengenalan Pemrograman Web</option>
+          <option>Public Speaking</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <button type="submit">Daftar Sekarang</button>
+      </div>
+    </form>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
